@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="index.css">
+    <link rel="icon" type="image/png" href="Imagenes/Logo.png">
+    <title>Redes eljimenez5</title>
+</head>
+<body>
+
+<div class="redes">
+
+    <a href="https://www.twitch.tv/eljimenez5" class= "btn twitch" style="--i:1">
+        <img src="Imagenes/Logo twitch.svg" class="logos" alt="logo twitch">Twitch
+    </a>
+
+    <a href="https://www.youtube.com/eljimenez5" class="btn yt" style="--i:2">
+        <img src="Imagenes/Logo yt.png" class="logos" alt="logo youtube">YouTube
+    </a>
+
+    <a href="https://www.instagram.com/eljimenez5" class="btn ig" style="--i:3">
+        <img src="Imagenes/Logo ig.png" class="logos" alt="logo instagram">Instagram
+    </a>
+
+    <a href="https://eljimenez5.github.io/webs" class="btn webs" style="--i:4">
+        <img src="Imagenes/Logo webs.svg" class="logos" alt="logo web">Webs
+    </a>
+
+    <a href="https://discord.gg/Hav7KAwN36" class="btn discord" style="--i:5">
+        <img src="Imagenes/Logo discord.webp" class="logos" alt="logo discord">Discord
+    </a>
+
+    <a href="https://www.tiktok.com/@eljimenez5" class="btn tiktok" style="--i:6">
+        <img src="Imagenes/Logo tiktok.png" class="logos" alt="logo tiktok">Tiktok
+    </a>
+
+</div>
+
+<!-- ⭐ GRUPO DE ESTRELLAS 1 -->
+<div class="grupo-estrellas grupo1">
+    <div class="estrella"></div>
+    <div class="estrella"></div>
+    <div class="estrella"></div>
+    <div class="estrella"></div>
+    <div class="estrella"></div>
+</div>
+
+<!-- ⭐ GRUPO DE ESTRELLAS 2 -->
+<div class="grupo-estrellas grupo2">
+    <div class="estrella"></div>
+    <div class="estrella"></div>
+    <div class="estrella"></div>
+    <div class="estrella"></div>
+    <div class="estrella"></div>
+</div>
+
+<!-- ⭐ ESTRELLAS FUGACES -->
+<div class="estrella-fugaz f1"></div>
+<div class="estrella-fugaz f2"></div>
+<div class="estrella-fugaz f3"></div>
+<div class="estrella-fugaz f4"></div>
+<div class="estrella-fugaz f5"></div>
+
+<!-- ⭐ NAVE SAIYAN -->
+<img src="Imagenes/Nave.webp" class="nave-saiyan" alt="Nave Saiyan">
+
+<script>
+const botonKi = document.querySelector('.modo-ki');
+let modo = 0;
+
+botonKi.addEventListener('click', () => {
+    document.body.classList.remove('ki-azul', 'ki-rojo', 'ki-amarillo');
+
+    modo++;
+
+    if (modo === 1) document.body.classList.add('ki-azul');      
+    if (modo === 2) document.body.classList.add('ki-rojo');      
+    if (modo === 3) document.body.classList.add('ki-amarillo'); 
+    if (modo === 4) modo = 0;                                  
+});
+</script>
+
+<footer class="footer">
+    © 2026 eljimenez5
+</footer>
+</body>
+</html>
